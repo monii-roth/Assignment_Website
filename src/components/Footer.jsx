@@ -24,11 +24,11 @@ function Footer() {
             </ul>
           </div>
           <div className="col-6 col-md-2">
-            <h5 className="fw-semibold">Shop</h5>
-            <ul className="list-unstyled small mb-0">
-              <i className="text-secondary text-decoration-none">Accessories</i><br />
-              <i className="text-secondary text-decoration-none">Computer</i><br />
-              <i className="text-secondary text-decoration-none">More</i>
+            <h5 className="fw-semibold">Social Media</h5>
+            <ul className="list-unstyled small text-secondary mb-0">
+              <li><i className="bi bi-facebook"></i>Facebook</li>
+              <li><i className="bi bi-instagram"></i>Instagram</li>
+              <li><i className="bi bi-youtube"></i>Youtube</li>
             </ul>
           </div>
           <div className="col-6 col-md-3">
