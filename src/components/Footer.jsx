@@ -5,9 +5,9 @@ function Footer() {
     <footer className="bg-black text-white pt-5 pb-3 mt-auto">
       <div className="container">
         <div className="row g-4">
-          <div className="col-md-4">
+          <div className="col-md-2">
             <h5 className="fw-bold text-primary">
-              <i className="bi bi-shop me-2"></i>GB7 Accessories Shop
+              <i className="bi bi-shop me-2"></i>GB7 Shop
             </h5>
             <p className="small text-secondary mb-0">
               Computer Accessories, storage,.. at fair price. Free delivery for
@@ -41,15 +41,13 @@ function Footer() {
                 <i className="bi bi-telephone me-2"></i>+855 95 635 735
               </li>
               <li>
-                <i className="bi bi-envelope me-2"></i>quicktech@accessories.com
+                <i className="bi bi-envelope me-2"></i>gb7@quicktech.com
               </li>
             </ul>
           </div>
           <div className="col-md-3">
             <h5 className="fw-semibold">We accept</h5>
-            <p className="small text-secondary mb-2">
-              Cash on delivery - ABA KQOR - Credit Card
-            </p>
+            <p className="small text-secondary mb-2">Cash on delivery - ABA KQOR - Credit Card</p>
           </div>
         </div>
       </div>
@@ -59,7 +57,7 @@ function Footer() {
       <p className="text-center small text-secondary mb-0">
         &copy; 2026 GB7 Accessories Shop. All rights reserved.
       </p>
-      <div className="col-md-6 text-center text-md-end">
+      <div className="col-md-12 text-center text-md-center">
         <a href="/privacy" className="text-secondary me-3">Privacy Policy</a>
         <a href="/terms" className="text-secondary">Terms & Conditions</a>
       </div>

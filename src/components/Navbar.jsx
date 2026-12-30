@@ -2,7 +2,7 @@ import { Link, NavLink } from 'react-router-dom'
 
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark modern-navbar sticky-top bg-black">
+    <nav className="navbar navbar-expand-md navbar-dark sticky-top bg-black">
       <div className="container">
         <Link className="navbar-brand d-flex align-items-center gap-2" to="/">
           <span className="brand-icon">
